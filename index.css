@@ -173,7 +173,6 @@ body {
     font-size: 14px;
 }
 
-/* RESPONSIVE */
 @media (max-width: 1200px) {
     .products-grid {
         grid-template-columns: repeat(3, 1fr);

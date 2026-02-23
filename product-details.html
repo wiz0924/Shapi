@@ -6,32 +6,31 @@
     <link rel="stylesheet" href="product-details.css">
 </head>
 <body>
-        <nav class="navbar">
-            <div class="nav-links">
-            <a href="javascript:history.back()" class="nav-back">← Go Back</a>
-            <a href="index.html" class="nav-home">Home</a>
+
+<nav class="navbar">
+    <div class="nav-links">
+        <a href="javascript:history.back()" class="nav-back">← Go Back</a>
+        <a href="index.html" class="nav-home">Home</a>
     </div>
-        </nav>
+</nav>
 
-        <div class="details-card">
-            <img id="productImage" src="" alt="Product Image">
+<div class="details-card">
+    <img id="productImage" src="" alt="Product Image">
 
-        <div class="details-info">
-            <h2 id="productTitle"></h2>
-            <p id="productRating"></p>
-            <p id="productSold"></p>
+    <div class="details-info">
+        <h2 id="productTitle"></h2>
+        <p id="productRating"></p>
+        <p id="productSold"></p>
 
-            <p class="price" id="productPrice"></p>
-            <p class="old-price" id="productOldPrice"></p>
-            <p class="discount" id="productDiscount"></p>
+        <p class="price" id="productPrice"></p>
+        <p class="old-price" id="productOldPrice"></p>
+        <p class="discount" id="productDiscount"></p>
 
-            <p id="productWholesale"></p>
+        <p id="productWholesale"></p>
 
+        <div class="product-options">
 
-            <div class="product-options">
-
-            <div class="option-group" id="dynamicOptionContainer">
-                </div>
+            <div class="option-group" id="dynamicOptionContainer" style="display:none;"></div>
 
             <div class="option-group">
                 <label>Quantity:</label>
@@ -42,10 +41,11 @@
 
         </div>
 
-            <button class="buy-btn">Buy Now</button>
-        </div>
-    </div>
+        <button class="buy-btn" id="buyNowBtn">Buy Now</button>
 
-    <script src="product-details.js"></script>
+    </div>
+</div>
+
+<script src="product-details.js"></script>
 </body>
 </html>
